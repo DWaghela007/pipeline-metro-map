@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="382" viewBox="0 0 1000 382" role="img" aria-label="Pipeline metro map of CI run #1, triggered by push. The run arrived: every job passed in 1m 04s, 9 stations on 5 lines. Slowest stop: Setup python, 35s. line pytest · Python ×4: Checkout (passed, 5s) → Setup python (passed, 35s) → Run pip install -e .[de… (passed, 9s) → Run pytest -q (passed, 1s); line Examples are up to date: Checkout (passed, 0s) → Setup python (passed, 1s) → Run pip install . (passed, 3s) → Run python tools/make_e… (passed, 1s) → Committed examples matc… (passed, 0s).">
+<title>Pipeline metro map of CI run #1, triggered by push. The run arrived: every job passed in 1m 04s, 9 stations on 5 lines. Slowest stop: Setup python, 35s. line pytest · Python ×4: Checkout (passed, 5s) → Setup python (passed, 35s) → Run pip install -e .[de… (passed, 9s) → Run pytest -q (passed, 1s); line Examples are up to date: Checkout (passed, 0s) → Setup python (passed, 1s) → Run pip install . (passed, 3s) → Run python tools/make_e… (passed, 1s) → Committed examples matc… (passed, 0s).</title>
+<style>
+  .serif{font-family:Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', 'DejaVu Serif', serif} .sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}70%{opacity:1;transform:scale(1.15)}100%{transform:scale(1)}}
+  @keyframes draw{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}
+  @keyframes ping{0%{transform:scale(.7);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+  @keyframes ride{0%{offset-distance:0%;opacity:0}5%{opacity:1}80%,95%{offset-distance:100%;opacity:1}100%{offset-distance:100%;opacity:0}}
+  .up{animation:up .9s cubic-bezier(.2,.7,.2,1) both} .fade{animation:fade 1s ease both}
+  .draw{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;animation:draw 1.4s ease-in-out both}
+  .train{offset-rotate:auto;offset-distance:100%;animation:ride 8s ease-in-out 2s infinite both}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="998" height="380" rx="16" fill="#FBFAF6" stroke="#E2DDD1"/>
+<text class="mono fade" x="34" y="46" font-size="12" letter-spacing="2" fill="#8A8F98">CI PIPELINE · MATRIX JOBS SHARE A CORRIDOR</text>
+<text class="mono fade" x="966" y="46" text-anchor="end" font-size="12" letter-spacing="1.5" fill="#8A8F98">13 DEC 2026 · 03:53 UTC</text>
+<text class="serif up" style="animation-delay:.1s" x="32" y="94" font-size="34" font-weight="700" letter-spacing="-.5" fill="#16181D">Pipeline Metro Map</text>
+<text class="sans up" style="animation-delay:.2s" x="34" y="124" font-size="15" fill="#555B66">DWaghela007/test-weather-station  ·  CI  ·  run #1  ·  push  ·  <tspan class="mono" font-size="13.5" fill="#16181D">00bc471</tspan></text>
+<text class="serif up" style="animation-delay:.3s" x="966" y="92" text-anchor="end" font-size="24" font-weight="700" fill="#16181D">Arrived <tspan fill="#16834A">✓</tspan></text>
+<text class="sans up" style="animation-delay:.35s" x="966" y="120" text-anchor="end" font-size="14" fill="#555B66">1m 04s door to door  ·  9 stations  ·  5 lines</text>
+<path d="M56 253.8 L142 253.8" pathLength="1" class="draw" stroke="#2F6FDB" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M142 253.8 L228 253.8" pathLength="1" class="draw" stroke="#2F6FDB" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M228 253.8 L314 253.8" pathLength="1" class="draw" stroke="#2F6FDB" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M314 253.8 C357 253.8 357 262 400 262" pathLength="1" class="draw" stroke="#2F6FDB" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M56 259.2 L142 259.2" pathLength="1" class="draw" stroke="#16834A" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M142 259.2 L228 259.2" pathLength="1" class="draw" stroke="#16834A" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M228 259.2 L314 259.2" pathLength="1" class="draw" stroke="#16834A" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M314 259.2 C357 259.2 357 262 400 262" pathLength="1" class="draw" stroke="#16834A" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M56 264.8 L142 264.8" pathLength="1" class="draw" stroke="#D98E04" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M142 264.8 L228 264.8" pathLength="1" class="draw" stroke="#D98E04" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M228 264.8 L314 264.8" pathLength="1" class="draw" stroke="#D98E04" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M314 264.8 C357 264.8 357 262 400 262" pathLength="1" class="draw" stroke="#D98E04" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M56 270.2 L142 270.2" pathLength="1" class="draw" stroke="#7C5CD6" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M142 270.2 L228 270.2" pathLength="1" class="draw" stroke="#7C5CD6" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M228 270.2 L314 270.2" pathLength="1" class="draw" stroke="#7C5CD6" stroke-width="4" style="animation-delay:0.3s"/>
+<path d="M314 270.2 C357 270.2 357 262 400 262" pathLength="1" class="draw" stroke="#7C5CD6" stroke-width="4" style="animation-delay:0.3s"/>
+<line class="fade" x1="40" y1="253.8" x2="56" y2="253.8" stroke="#2F6FDB" stroke-width="4"/>
+<line class="fade" x1="40" y1="259.2" x2="56" y2="259.2" stroke="#16834A" stroke-width="4"/>
+<line class="fade" x1="40" y1="264.8" x2="56" y2="264.8" stroke="#D98E04" stroke-width="4"/>
+<line class="fade" x1="40" y1="270.2" x2="56" y2="270.2" stroke="#7C5CD6" stroke-width="4"/>
+<rect class="fade" x="37.5" y="242.8" width="5" height="38.5" rx="2.5" fill="#16181D"/>
+<path d="M400 262 L486 262" pathLength="1" class="draw" stroke="#0E9AA7" stroke-width="4" style="animation-delay:0.6s"/>
+<path d="M486 262 L572 262" pathLength="1" class="draw" stroke="#0E9AA7" stroke-width="4" style="animation-delay:0.6s"/>
+<path d="M572 262 L658 262" pathLength="1" class="draw" stroke="#0E9AA7" stroke-width="4" style="animation-delay:0.6s"/>
+<path d="M658 262 L744 262" pathLength="1" class="draw" stroke="#0E9AA7" stroke-width="4" style="animation-delay:0.6s"/>
+<path d="M744 262 L830 262" pathLength="1" class="draw" stroke="#0E9AA7" stroke-width="4" style="animation-delay:0.6s"/>
+<line class="fade" x1="830" y1="262" x2="846" y2="262" stroke="#0E9AA7" stroke-width="4"/>
+<rect class="fade" x="843.5" y="251" width="5" height="22" rx="2.5" fill="#16181D"/>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.6s both;transform-origin:400px 262px"><circle cx="400" cy="262" r="9.5" fill="#FBFAF6" stroke="#16181D" stroke-width="3"/><circle cx="400" cy="262" r="3" fill="#16181D"/></g>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.3s both;transform-origin:56px 262px"><rect x="48.5" y="246.2" width="15" height="31.5" rx="7.5" fill="#FBFAF6" stroke="#16181D" stroke-width="2.8"/></g>
+<text class="sans fade" style="animation-delay:0.6s" x="58" y="238.8" font-size="12.5" transform="rotate(-38 58 238.8)" fill="#16181D">Checkout</text>
+<text class="mono fade" style="animation-delay:0.6s" x="56" y="295.2" text-anchor="middle" font-size="10.5" fill="#555B66">5s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.4s both;transform-origin:142px 262px"><rect x="134.5" y="246.2" width="15" height="31.5" rx="7.5" fill="#FBFAF6" stroke="#16181D" stroke-width="2.8"/></g>
+<text class="sans fade" style="animation-delay:0.6s" x="144" y="238.8" font-size="12.5" transform="rotate(-38 144 238.8)" fill="#16181D">Setup python</text>
+<text class="mono fade" style="animation-delay:0.7s" x="142" y="295.2" text-anchor="middle" font-size="10.5" fill="#D9412B" font-weight="700">35s</text>
+<path pathLength="1" class="draw" stroke="#D9412B" stroke-width="2" style="animation-delay:1.3s" d="M122.2 292.2 C122.2 280.2 161.8 279.2 162.8 291.2 C162.8 303.2 124.2 304.2 119.2 289.2"/>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.5s both;transform-origin:228px 262px"><rect x="220.5" y="246.2" width="15" height="31.5" rx="7.5" fill="#FBFAF6" stroke="#16181D" stroke-width="2.8"/></g>
+<text class="sans fade" style="animation-delay:0.7s" x="230" y="238.8" font-size="12.5" transform="rotate(-38 230 238.8)" fill="#16181D">Run pip install -e .[de…</text>
+<text class="mono fade" style="animation-delay:0.8s" x="228" y="295.2" text-anchor="middle" font-size="10.5" fill="#555B66">9s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.5s both;transform-origin:314px 262px"><rect x="306.5" y="246.2" width="15" height="31.5" rx="7.5" fill="#FBFAF6" stroke="#16181D" stroke-width="2.8"/></g>
+<text class="sans fade" style="animation-delay:0.7s" x="316" y="238.8" font-size="12.5" transform="rotate(-38 316 238.8)" fill="#16181D">Run pytest -q</text>
+<text class="mono fade" style="animation-delay:0.8s" x="314" y="295.2" text-anchor="middle" font-size="10.5" fill="#555B66">1s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.7s both;transform-origin:486px 262px"><circle cx="486" cy="262" r="7" fill="#FBFAF6" stroke="#0E9AA7" stroke-width="3"/></g>
+<text class="sans fade" style="animation-delay:0.9s" x="488" y="247" font-size="12.5" transform="rotate(-38 488 247)" fill="#16181D">Checkout</text>
+<text class="mono fade" style="animation-delay:1s" x="486" y="287" text-anchor="middle" font-size="10.5" fill="#555B66">0s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.8s both;transform-origin:572px 262px"><circle cx="572" cy="262" r="7" fill="#FBFAF6" stroke="#0E9AA7" stroke-width="3"/></g>
+<text class="sans fade" style="animation-delay:1s" x="574" y="247" font-size="12.5" transform="rotate(-38 574 247)" fill="#16181D">Setup python</text>
+<text class="mono fade" style="animation-delay:1.1s" x="572" y="287" text-anchor="middle" font-size="10.5" fill="#555B66">1s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.8s both;transform-origin:658px 262px"><circle cx="658" cy="262" r="7" fill="#FBFAF6" stroke="#0E9AA7" stroke-width="3"/></g>
+<text class="sans fade" style="animation-delay:1s" x="660" y="247" font-size="12.5" transform="rotate(-38 660 247)" fill="#16181D">Run pip install .</text>
+<text class="mono fade" style="animation-delay:1.1s" x="658" y="287" text-anchor="middle" font-size="10.5" fill="#555B66">3s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.9s both;transform-origin:744px 262px"><circle cx="744" cy="262" r="7" fill="#FBFAF6" stroke="#0E9AA7" stroke-width="3"/></g>
+<text class="sans fade" style="animation-delay:1.1s" x="746" y="247" font-size="12.5" transform="rotate(-38 746 247)" fill="#16181D">Run python tools/make_e…</text>
+<text class="mono fade" style="animation-delay:1.2s" x="744" y="287" text-anchor="middle" font-size="10.5" fill="#555B66">1s</text>
+<g style="animation:pop .6s cubic-bezier(.2,.7,.2,1) 0.9s both;transform-origin:830px 262px"><circle cx="830" cy="262" r="7" fill="#FBFAF6" stroke="#0E9AA7" stroke-width="3"/></g>
+<text class="sans fade" style="animation-delay:1.1s" x="832" y="247" font-size="12.5" transform="rotate(-38 832 247)" fill="#16181D">Committed examples matc…</text>
+<text class="mono fade" style="animation-delay:1.2s" x="830" y="287" text-anchor="middle" font-size="10.5" fill="#555B66">0s</text>
+<g class="train" style="offset-path:path('M56 259.2 L142 259.2 L228 259.2 L314 259.2 C357 259.2 357 262 400 262 L486 262 L572 262 L658 262 L744 262 L830 262');transform-origin:0 0"><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#16181D"/><rect x="-7" y="-2.5" width="5" height="5" rx="1.2" fill="#FBFAF6"/><rect x="1" y="-2.5" width="5" height="5" rx="1.2" fill="#FBFAF6"/><circle cx="10" cy="0" r="1.6" fill="#FBFAF6"/></g>
+<line x1="34" y1="326" x2="966" y2="326" stroke="#E6E1D5"/>
+<text class="mono fade" style="animation-delay:1.2s" x="966" y="352" text-anchor="end" font-size="11.5" letter-spacing=".5" fill="#D9412B">SLOWEST STOP · Setup python 35s (55% of the run)</text>
+<g class="fade" style="animation-delay:1.1s"><line x1="34" y1="342.9" x2="56" y2="342.9" stroke="#2F6FDB" stroke-width="2.4" stroke-linecap="round"/><line x1="34" y1="346.3" x2="56" y2="346.3" stroke="#16834A" stroke-width="2.4" stroke-linecap="round"/><line x1="34" y1="349.7" x2="56" y2="349.7" stroke="#D98E04" stroke-width="2.4" stroke-linecap="round"/><line x1="34" y1="353.1" x2="56" y2="353.1" stroke="#7C5CD6" stroke-width="2.4" stroke-linecap="round"/><text class="sans" x="64" y="352" font-size="12.5" fill="#16181D">pytest · Python ×4</text></g>
+<g class="fade" style="animation-delay:1.1s"><line x1="204.8" y1="348" x2="226.8" y2="348" stroke="#0E9AA7" stroke-width="3" stroke-linecap="round"/><text class="sans" x="234.8" y="352" font-size="12.5" fill="#16181D">Examples are up to date</text></g>
+</svg>

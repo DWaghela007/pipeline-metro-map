@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-metro-map"
+version = "1.0.0"
+description = "Draw a GitHub Actions run as an animated metro map: jobs are lines, steps are stations, and the train stops at the red signal of the first failure."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Dhaval Vaghela" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["github-actions", "ci", "pipeline", "visualization", "qa", "svg"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+metro-map = "metro_map.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/DWaghela007/pipeline-metro-map"
+
+[tool.setuptools]
+packages = ["metro_map"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

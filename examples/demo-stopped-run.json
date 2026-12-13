@@ -1,0 +1,164 @@
+{
+ "repository": "DWaghela007/playwright-typescript-framework",
+ "run": {
+  "id": 49063831994,
+  "name": "Playwright Tests",
+  "run_number": null,
+  "event": "push",
+  "status": "completed",
+  "conclusion": "failure",
+  "head_sha": "",
+  "head_branch": "main",
+  "display_title": "Demo: a type error stops the line",
+  "run_started_at": "2026-12-13T03:53:41Z",
+  "updated_at": "2026-12-13T03:56:34Z",
+  "html_url": "https://github.com/DWaghela007/playwright-typescript-framework/actions/runs/49063831994"
+ },
+ "jobs": [
+  {
+   "name": "E2E · Chromium, Firefox, WebKit, Mobile",
+   "status": "completed",
+   "conclusion": "failure",
+   "started_at": "2026-12-13T03:53:45Z",
+   "completed_at": "2026-12-13T03:56:20Z",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:45Z",
+     "completed_at": "2026-12-13T03:53:47Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:47Z",
+     "completed_at": "2026-12-13T03:53:48Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-node@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:48Z",
+     "completed_at": "2026-12-13T03:53:50Z"
+    },
+    {
+     "number": 4,
+     "name": "Install dependencies",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:50Z",
+     "completed_at": "2026-12-13T03:53:51Z"
+    },
+    {
+     "number": 5,
+     "name": "Install Playwright browsers",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:51Z",
+     "completed_at": "2026-12-13T03:54:32Z"
+    },
+    {
+     "number": 6,
+     "name": "Type check",
+     "status": "completed",
+     "conclusion": "failure",
+     "started_at": "2026-12-13T03:54:32Z",
+     "completed_at": "2026-12-13T03:54:32Z"
+    },
+    {
+     "number": 7,
+     "name": "Run tests",
+     "status": "completed",
+     "conclusion": "skipped",
+     "started_at": "2026-12-13T03:54:32Z",
+     "completed_at": "2026-12-13T03:54:32Z"
+    },
+    {
+     "number": 8,
+     "name": "Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:55:43Z",
+     "completed_at": "2026-12-13T03:55:43Z"
+    },
+    {
+     "number": 9,
+     "name": "Grow the test garden",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:55:43Z",
+     "completed_at": "2026-12-13T03:56:09Z"
+    },
+    {
+     "number": 10,
+     "name": "Update the weather station",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:56:09Z",
+     "completed_at": "2026-12-13T03:56:12Z"
+    },
+    {
+     "number": 11,
+     "name": "Upload HTML report",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:56:12Z",
+     "completed_at": "2026-12-13T03:56:14Z"
+    },
+    {
+     "number": 12,
+     "name": "Prepare report for GitHub Pages",
+     "status": "completed",
+     "conclusion": "skipped",
+     "started_at": "2026-12-13T03:56:14Z",
+     "completed_at": "2026-12-13T03:56:14Z"
+    },
+    {
+     "number": 22,
+     "name": "Post Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:56:17Z",
+     "completed_at": "2026-12-13T03:56:17Z"
+    },
+    {
+     "number": 23,
+     "name": "Post Run actions/setup-node@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:56:17Z",
+     "completed_at": "2026-12-13T03:56:17Z"
+    },
+    {
+     "number": 24,
+     "name": "Post Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:56:17Z",
+     "completed_at": "2026-12-13T03:56:17Z"
+    },
+    {
+     "number": 25,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:56:17Z",
+     "completed_at": "2026-12-13T03:56:17Z"
+    }
+   ]
+  },
+  {
+   "name": "Publish report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "started_at": "2026-12-13T03:56:20Z",
+   "completed_at": "2026-12-13T03:56:20Z",
+   "steps": []
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "repository": "DWaghela007/test-weather-station",
+ "run": {
+  "id": 49063808651,
+  "name": "CI",
+  "run_number": 1,
+  "event": "push",
+  "status": "completed",
+  "conclusion": "success",
+  "head_sha": "00bc471ffbc1d0bb332825d3bd87519a0bf89b41",
+  "head_branch": "main",
+  "display_title": "Test Weather Station: a weather forecast for Playwright test suites",
+  "run_started_at": "2026-12-13T03:53:23Z",
+  "updated_at": "2026-12-13T03:54:31Z",
+  "html_url": "https://github.com/DWaghela007/test-weather-station/actions/runs/49063808651"
+ },
+ "jobs": [
+  {
+   "name": "pytest · Python 3.13 · ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-12-13T03:53:26Z",
+   "completed_at": "2026-12-13T03:53:38Z",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:27Z",
+     "completed_at": "2026-12-13T03:53:28Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:28Z",
+     "completed_at": "2026-12-13T03:53:29Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:29Z",
+     "completed_at": "2026-12-13T03:53:29Z"
+    },
+    {
+     "number": 4,
+     "name": "Run pip install -e .[dev]",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:29Z",
+     "completed_at": "2026-12-13T03:53:35Z"
+    },
+    {
+     "number": 5,
+     "name": "Run pytest -q",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:35Z",
+     "completed_at": "2026-12-13T03:53:35Z"
+    },
+    {
+     "number": 9,
+     "name": "Post Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:35Z",
+     "completed_at": "2026-12-13T03:53:36Z"
+    },
+    {
+     "number": 10,
+     "name": "Post Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:36Z",
+     "completed_at": "2026-12-13T03:53:36Z"
+    },
+    {
+     "number": 11,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:36Z",
+     "completed_at": "2026-12-13T03:53:36Z"
+    }
+   ]
+  },
+  {
+   "name": "pytest · Python 3.10 · windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-12-13T03:53:26Z",
+   "completed_at": "2026-12-13T03:54:19Z",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:28Z",
+     "completed_at": "2026-12-13T03:53:29Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:29Z",
+     "completed_at": "2026-12-13T03:53:33Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:34Z",
+     "completed_at": "2026-12-13T03:54:09Z"
+    },
+    {
+     "number": 4,
+     "name": "Run pip install -e .[dev]",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:09Z",
+     "completed_at": "2026-12-13T03:54:15Z"
+    },
+    {
+     "number": 5,
+     "name": "Run pytest -q",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:15Z",
+     "completed_at": "2026-12-13T03:54:16Z"
+    },
+    {
+     "number": 9,
+     "name": "Post Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:16Z",
+     "completed_at": "2026-12-13T03:54:16Z"
+    },
+    {
+     "number": 10,
+     "name": "Post Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:16Z",
+     "completed_at": "2026-12-13T03:54:17Z"
+    },
+    {
+     "number": 11,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:17Z",
+     "completed_at": "2026-12-13T03:54:17Z"
+    }
+   ]
+  },
+  {
+   "name": "pytest · Python 3.13 · windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-12-13T03:53:26Z",
+   "completed_at": "2026-12-13T03:53:46Z",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:27Z",
+     "completed_at": "2026-12-13T03:53:28Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:28Z",
+     "completed_at": "2026-12-13T03:53:33Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:33Z",
+     "completed_at": "2026-12-13T03:53:33Z"
+    },
+    {
+     "number": 4,
+     "name": "Run pip install -e .[dev]",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:33Z",
+     "completed_at": "2026-12-13T03:53:42Z"
+    },
+    {
+     "number": 5,
+     "name": "Run pytest -q",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:42Z",
+     "completed_at": "2026-12-13T03:53:42Z"
+    },
+    {
+     "number": 9,
+     "name": "Post Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:42Z",
+     "completed_at": "2026-12-13T03:53:43Z"
+    },
+    {
+     "number": 10,
+     "name": "Post Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:43Z",
+     "completed_at": "2026-12-13T03:53:44Z"
+    },
+    {
+     "number": 11,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:44Z",
+     "completed_at": "2026-12-13T03:53:44Z"
+    }
+   ]
+  },
+  {
+   "name": "pytest · Python 3.10 · ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-12-13T03:53:26Z",
+   "completed_at": "2026-12-13T03:53:39Z",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:27Z",
+     "completed_at": "2026-12-13T03:53:28Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:28Z",
+     "completed_at": "2026-12-13T03:53:28Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:28Z",
+     "completed_at": "2026-12-13T03:53:33Z"
+    },
+    {
+     "number": 4,
+     "name": "Run pip install -e .[dev]",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:33Z",
+     "completed_at": "2026-12-13T03:53:36Z"
+    },
+    {
+     "number": 5,
+     "name": "Run pytest -q",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:36Z",
+     "completed_at": "2026-12-13T03:53:36Z"
+    },
+    {
+     "number": 9,
+     "name": "Post Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:36Z",
+     "completed_at": "2026-12-13T03:53:37Z"
+    },
+    {
+     "number": 10,
+     "name": "Post Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:37Z",
+     "completed_at": "2026-12-13T03:53:37Z"
+    },
+    {
+     "number": 11,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:53:37Z",
+     "completed_at": "2026-12-13T03:53:37Z"
+    }
+   ]
+  },
+  {
+   "name": "Examples are up to date",
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-12-13T03:54:21Z",
+   "completed_at": "2026-12-13T03:54:30Z",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:22Z",
+     "completed_at": "2026-12-13T03:54:23Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:23Z",
+     "completed_at": "2026-12-13T03:54:23Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:23Z",
+     "completed_at": "2026-12-13T03:54:24Z"
+    },
+    {
+     "number": 4,
+     "name": "Run pip install .",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:24Z",
+     "completed_at": "2026-12-13T03:54:27Z"
+    },
+    {
+     "number": 5,
+     "name": "Run python tools/make_examples.py",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:27Z",
+     "completed_at": "2026-12-13T03:54:28Z"
+    },
+    {
+     "number": 6,
+     "name": "Committed examples match the code",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:28Z",
+     "completed_at": "2026-12-13T03:54:28Z"
+    },
+    {
+     "number": 11,
+     "name": "Post Run actions/setup-python@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:28Z",
+     "completed_at": "2026-12-13T03:54:28Z"
+    },
+    {
+     "number": 12,
+     "name": "Post Run actions/checkout@v7",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:28Z",
+     "completed_at": "2026-12-13T03:54:28Z"
+    },
+    {
+     "number": 13,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-13T03:54:28Z",
+     "completed_at": "2026-12-13T03:54:28Z"
+    }
+   ]
+  }
+ ]
+}
